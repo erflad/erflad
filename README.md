@@ -8,15 +8,14 @@
 
 ## About
 
-I'm a first-year electrical engineering student interested in how transistor behavior shapes analog circuit design. I work on satellite electronics with UW Orbital and study analog IC design through the UWASIC Analog Bootcamp. I also swim varsity for Waterloo.
+I'm a first-year electrical engineering student interested in how transistor behavior shapes analog circuit design. I work on satellite electronics with UW Orbital and study analog IC design through the UWASIC Analog Bootcamp. Also a piano enthusiast. 
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
 | **Two-stage CMOS op-amp** | Built a SKY130 schematic in Xschem and set up an ngspice testbench to check the DC operating point. |
-| **UW Orbital satellite electronics** | Compared cavity filters for the RF link and researched radiation and thermal mitigation for the electrical power system. |
-| **Digital Archaeologist** | Built a Python CLI that scans documents for deadlines and follow-ups, caches results in SQLite, and generates an HTML report. |
+| **File History Tracker** | Built a Python CLI that scans documents for deadlines and follow-ups, caches results in SQLite, and generates an HTML report. |
 
 ## Tools
 
