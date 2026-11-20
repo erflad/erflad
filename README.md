@@ -2,13 +2,13 @@
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;color=0:0B192C,100:087E8B&amp;section=header">
 </p>
 
-<h1 align="center">Alfred Lai</h1>
+<h1 align="center">alfred</h1>
 <p align="center"><strong>Electrical Engineering · University of Waterloo</strong></p>
 <p align="center">Analog circuits · Semiconductor device physics · PCB design</p>
 
 ## About
 
-I'm a first-year electrical engineering student interested in how transistor behavior shapes analog circuit design. I work on satellite electronics with UW Orbital and study analog IC design through the UWASIC Analog Bootcamp. Also a piano enthusiast. 
+I'm a first-year electrical engineering student interested in how transistor behavior shapes analog circuit design. I work on satellite electronics with UW Orbital and study analog IC design through the UWASIC Analog Bootcamp. 
 
 ## Selected projects
 
