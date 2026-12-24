@@ -8,7 +8,9 @@
 
 ## About
 
-I'm a first-year electrical engineering student interested in how transistor behavior shapes analog circuit design. I work on satellite electronics with UW Orbital and study analog IC design through the UWASIC Analog Bootcamp. 
+I'm a first-year Electrical Engineering student at the University of Waterloo. My interest in engineering stems from years of building computers and benchmarking GPUs, which eventually led me to explore how the hardware itself is designed.
+
+I'm currently developing my understanding of electronics, embedded systems and controls, with a long-term goal of working in the semiconductor industry. I use this GitHub to document my projects, experiments and progress as I learn.
 
 ## Selected projects
 
